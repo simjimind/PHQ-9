@@ -24,6 +24,8 @@ body{font-family:'Noto Sans KR',sans-serif;font-weight:300;background:var(--bg);
 .site-top{text-align:center;margin-bottom:2rem;animation:floatIn .6s ease both}
 .logo-img{height:46px}
 .logo-txt{display:none}
+.logo-link{display:inline-block;text-decoration:none;transition:opacity .2s}
+.logo-link:hover{opacity:.7}
 .logo-fb{font-family:'Raleway',sans-serif;font-weight:300;font-size:20px;
   letter-spacing:.08em;line-height:1}
 .logo-fb .a{color:var(--main)} .logo-fb .m{color:var(--sage)}
@@ -145,15 +147,17 @@ body{font-family:'Noto Sans KR',sans-serif;font-weight:300;background:var(--bg);
 <div class="deco d2"></div>
 <div class="wrap">
   <div class="site-top">
-    <img class="logo-img" src="https://raw.githubusercontent.com/simjimind/adlermind/main/image/adlermind_logo.png"
-         alt="ADLER MIND 협동조합"
-         onerror="this.style.display='none';document.querySelector('.logo-txt').style.display='block'">
-    <div class="logo-txt">
-      <div class="logo-fb">
-        <span class="a">A</span><span class="rest">DLER </span><span class="m">M</span><span class="rest">IND</span>
-        <span class="logo-sub">협 동 조 합</span>
+    <a class="logo-link" href="https://adlermind.co.kr" target="_blank" rel="noopener" aria-label="ADLER MIND 협동조합 홈페이지로 이동">
+      <img class="logo-img" src="https://raw.githubusercontent.com/simjimind/adlermind/main/image/adlermind_logo.png"
+           alt="ADLER MIND 협동조합"
+           onerror="this.style.display='none';document.querySelector('.logo-txt').style.display='block'">
+      <div class="logo-txt">
+        <div class="logo-fb">
+          <span class="a">A</span><span class="rest">DLER </span><span class="m">M</span><span class="rest">IND</span>
+          <span class="logo-sub">협 동 조 합</span>
+        </div>
       </div>
-    </div>
+    </a>
   </div>
   <div id="app"></div>
   <div class="ft">ADLER MIND 협동조합 · 아들러 개인심리학 기반 전문가 공동체</div>
